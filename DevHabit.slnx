@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="C:/Users/IMII-User/Downloads/756ee68929bfc5382f9ad44a83e660dc-5c95233c4def7da01117cf927f7fd0caf3731365/756ee68929bfc5382f9ad44a83e660dc-5c95233c4def7da01117cf927f7fd0caf3731365/.editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="DevHabit.Api/DevHabit.Api.csproj" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
