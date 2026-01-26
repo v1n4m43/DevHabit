@@ -69,5 +69,38 @@ internal static class HabitMappings
         };
         return habit;
     }
+
+    public static void UpdateFromDto(this Habit habit, UpdateHabitDto dto)
+    {
+        //Update basic properties
+        habit.Name = dto.Name;
+        habit.Description = dto.Description;
+        habit.Type = dto.Type;
+        habit.EndDate = dto.EndDate;
+
+        //Update Frequency
+        habit.Frequency = new Frequency
+        {
+            Type = dto.Frequency.Type,
+            TimesPerPeriod = dto.Frequency.TimesPerPeriod
+        };
+
+        //Update Target
+        habit.Target = new Target
+        {
+            Value = dto.Target.Value,
+            Unit = dto.Target.Unit
+        };
+
+        //Update Milestone
+        if (dto.Milestone != null)
+        {
+            habit.Milestone = habit.Milestone ?? new Milestone();
+            habit.Milestone.Target = dto.Milestone.Target;
+        }
+
+        habit.UpdatedAtUtc = DateTime.UtcNow;
+    }
+
 }
 
