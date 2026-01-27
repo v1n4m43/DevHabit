@@ -14,9 +14,6 @@ public static class DatabaseExtensions
 
         await dbContext.Database.MigrateAsync();
         app.Logger.LogInformation("Database migrations applied successfully.");
-
-
-
     }
 }
 
